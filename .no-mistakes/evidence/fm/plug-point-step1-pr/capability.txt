@@ -1,0 +1,59 @@
+tmux visible-capture => yes rc=0
+tmux push => no rc=0
+tmux keys => Escape Enter C-c C-u rc=0
+tmux state-verified => yes rc=0
+tmux exit => yes rc=0
+tmux relaunch => yes rc=0
+tmux secondmate => yes rc=0
+tmux remote-secondmate => no rc=0
+tmux supervisor => yes rc=0
+tmux required-tools => tmux treehouse rc=0
+herdr visible-capture => yes rc=0
+herdr push => yes rc=0
+herdr keys => Escape Enter C-c C-u rc=0
+herdr state-verified => yes rc=0
+herdr exit => yes rc=0
+herdr relaunch => yes rc=0
+herdr secondmate => yes rc=0
+herdr remote-secondmate => yes rc=0
+herdr supervisor => yes rc=0
+herdr required-tools => herdr jq treehouse rc=0
+rex visible-capture => yes rc=0
+rex push => yes rc=0
+rex keys => Escape Enter C-c C-u rc=0
+rex state-verified => yes rc=0
+rex exit => yes rc=0
+rex relaunch => yes rc=0
+rex secondmate => yes rc=0
+rex remote-secondmate => yes rc=0
+rex supervisor => yes rc=0
+rex required-tools => rex jq treehouse rc=0
+t3code visible-capture => no rc=0
+t3code push => yes rc=0
+t3code keys => Escape Enter C-c rc=0
+t3code state-verified => yes rc=0
+t3code exit => no rc=0
+t3code relaunch => no rc=0
+t3code secondmate => yes rc=0
+t3code remote-secondmate => no rc=0
+t3code supervisor => yes rc=0
+t3code required-tools => node treehouse rc=0
+orca visible-capture => no rc=0
+orca push => no rc=0
+orca keys => Enter C-c rc=0
+orca state-verified => no rc=0
+orca exit => yes rc=0
+orca relaunch => no rc=0
+orca secondmate => no rc=0
+orca remote-secondmate => no rc=0
+orca supervisor => no rc=0
+orca required-tools => orca rc=0
+---refusals
+error: backend 'nope' has no capability answers (known: tmux herdr zellij orca cmux paseo rex t3code tern hc)
+rc=1
+error: unknown backend capability 'bogus' (asked of backend 'herdr')
+rc=1
+capable rc=0
+capable-no rc=1
+error: backend 'nope' has no capability answers (known: tmux herdr zellij orca cmux paseo rex t3code tern hc)
+capable-refuse rc=2
